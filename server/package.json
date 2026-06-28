@@ -1,0 +1,19 @@
+{
+  "name": "web-scraper-server",
+  "version": "1.0.0",
+  "description": "Server for web scraper application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "axios": "^1.4.0",
+    "cheerio": "^1.0.0-rc.12"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}

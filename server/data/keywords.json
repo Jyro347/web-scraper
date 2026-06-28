@@ -1,0 +1,27 @@
+{
+  "javascript": [
+    "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "https://javascript.info/",
+    "https://www.w3schools.com/js/"
+  ],
+  "python": [
+    "https://www.python.org/",
+    "https://docs.python.org/3/",
+    "https://realpython.com/"
+  ],
+  "web development": [
+    "https://developer.mozilla.org/en-US/",
+    "https://www.freecodecamp.org/",
+    "https://css-tricks.com/"
+  ],
+  "database": [
+    "https://www.mongodb.com/",
+    "https://www.postgresql.org/",
+    "https://dev.mysql.com/doc/"
+  ],
+  "machine learning": [
+    "https://www.tensorflow.org/",
+    "https://pytorch.org/",
+    "https://scikit-learn.org/"
+  ]
+}

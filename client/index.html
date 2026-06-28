@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сборщик веб-контента</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌐 Сборщик веб-контента</h1>
+            <p>Поиск и сохранение веб-контента для оффлайн чтения</p>
+        </header>
+
+        <main>
+            <section class="search-section">
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="keywordInput" 
+                        placeholder="Введите ключевое слово (например: javascript, python...)"
+                        autocomplete="off"
+                    >
+                    <button id="searchBtn">Найти ссылки</button>
+                </div>
+                <div id="suggestions" class="suggestions">
+                    <small>Доступные ключевые слова: <span id="availableKeywords"></span></small>
+                </div>
+            </section>
+
+            <section id="errorSection" class="error-section" style="display: none;">
+                <div class="error-message"></div>
+            </section>
+
+            <section id="urlsSection" class="urls-section" style="display: none;">
+                <h2>Найденные ссылки</h2>
+                <div id="urlsList" class="urls-list"></div>
+            </section>
+
+            <section id="downloadSection" class="download-section" style="display: none;">
+                <h2>Прогресс загрузки</h2>
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div id="progressFill" class="progress-fill"></div>
+                    </div>
+                    <div id="progressInfo" class="progress-info">
+                        <span id="progressPercentage">0%</span>
+                        <span id="progressSize">0 / 0 байт</span>
+                    </div>
+                </div>
+                <button id="cancelDownloadBtn" class="btn-danger">Отменить загрузку</button>
+            </section>
+
+            <section id="savedContentSection" class="saved-content-section">
+                <h2>Сохранённый контент</h2>
+                <div id="savedContentList" class="saved-content-list">
+                    <p class="empty-state">Нет сохранённого контента. Найдите ключевое слово и загрузите содержимое!</p>
+                </div>
+            </section>
+
+            <section id="viewerSection" class="viewer-section" style="display: none;">
+                <div class="viewer-header">
+                    <h2 id="viewerTitle">Просмотр контента</h2>
+                    <button id="closeViewerBtn" class="btn-close">✕</button>
+                </div>
+                <div id="viewerContent" class="viewer-content"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
